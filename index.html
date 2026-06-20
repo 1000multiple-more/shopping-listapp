@@ -1,0 +1,29 @@
+<!-- Created: 2026-06-15 14:00 -->
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>쇼핑 리스트</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="card">
+    <h1 class="app-title">🛒 쇼핑 리스트</h1>
+
+    <form id="addForm" class="add-form">
+      <input type="text" id="itemInput" placeholder="살 물건을 입력하세요" autocomplete="off" />
+      <button type="submit" class="add-btn">추가</button>
+    </form>
+
+    <ul id="itemList" class="item-list"></ul>
+
+    <div class="footer">
+      <span id="summary" class="summary"></span>
+      <button id="clearCheckedBtn" class="clear-btn">완료 항목 삭제</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
